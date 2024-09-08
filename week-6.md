@@ -1,0 +1,2 @@
+this week I learnt how to use colour ramps to add colour to the noise, the process was quite different than blender which I am used to, so it did take me a while to figure out the process. I also learnt how to use lerp nodes to overlap textures, I created a new noise to make clouds for the planet. I used a clamp node which only transfers the higher value aspect of the cloud noise to overlap, I also added a multiple node to allow for the adjustment of cloud density.
+next week i will be looking into adding bioclimatic and artic zones to the planets generation sequence.
