@@ -1,0 +1,1 @@
+this week i was able to effectively create a node based gradient system using the linear gradient node as a base, by adding a bunch of math nodes to it through testing, i was able to make it very customizable. 
